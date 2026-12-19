@@ -1,2 +1,3 @@
-import HealthcareHRApp from './src/HealthcareHRSystem.jsx';
-   export default HealthcareHRApp;
+import HealthcareHRSystem from './src/HealthcareHRSystem.jsx';
+
+export default HealthcareHRSystem;
