@@ -1,1 +1,1 @@
-{ default } from './HealthcareHRSystem.jsx';
+export { default } from './HealthcareHRSystem.jsx';
